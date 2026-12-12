@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="es" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vega Films · Jesús Antonio Vega Ortega — Director de Fotografía y Productor Audiovisual</title>
+<meta name="description" content="Vega Films: cine documental, tomas aéreas con dron, fotografía y color grading. Jesús Antonio Vega Ortega, Director de Fotografía y Productor Audiovisual.">
+<meta name="theme-color" content="#0a0a0a">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Vega Films · Director de Fotografía y Productor Audiovisual">
+<meta property="og:description" content="Cine documental, drones, fotografía y color grading.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script>document.documentElement.className='js';</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Jesús Antonio Vega Ortega","jobTitle":"Director de Fotografía y Productor Audiovisual","worksFor":{"@type":"Organization","name":"Vega Films"}}
+</script>
+</head>
+<body>
+<a class="skip" href="#trabajos">Saltar al contenido</a>
+<div class="grain" aria-hidden="true"></div>
+
+<!-- ============ NAVEGACIÓN ============ -->
+<header class="nav" id="nav">
+  <a class="brand" href="#inicio" aria-label="Vega Films, inicio">
+    <svg viewBox="0 0 1000 1000" width="30" height="30" aria-hidden="true"><use href="#sol"/></svg>
+    <span>VEGA FILMS</span>
+  </a>
+  <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
+  <nav id="menu" class="menu" aria-label="Principal">
+    <a href="#trabajos">Trabajos</a>
+    <a href="#sobre-mi">Sobre mí</a>
+    <a href="#contacto">Contacto</a>
+    <a class="menu-cta" href="#contacto">Hablemos</a>
+  </nav>
+</header>
+
+<!-- Símbolo del logo (sol con franjas), reutilizado en todo el sitio -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <clipPath id="solClip"><circle cx="500" cy="500" r="420"/></clipPath>
+    <symbol id="sol" viewBox="0 0 1000 1000">
+      <g clip-path="url(#solClip)" fill="currentColor">
+        <rect x="80" y="80" width="840" height="460"/><rect x="80" y="585" width="840" height="65"/>
+        <rect x="80" y="710" width="840" height="65"/><rect x="80" y="850" width="840" height="70"/>
+      </g>
+    </symbol>
+  </defs>
+</svg>
+
+<main>
+<!-- ============ PORTADA ============ -->
+<section class="hero" id="inicio">
+  <video class="hero-video" id="heroVideo" muted loop playsinline preload="none" aria-hidden="true"></video>
+  <div class="hero-shade" aria-hidden="true"></div>
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="kicker"><span class="rec" aria-hidden="true"></span>Director de Fotografía · Productor Audiovisual</p>
+      <h1>Imágenes que se sienten como <em>cine</em>.</h1>
+      <p class="hero-name">Jesús Antonio Vega Ortega</p>
+      <p class="hero-lead">Cine documental, tomas aéreas, fotografía y color. Historias reales contadas con luz, movimiento y sonido cuidados.</p>
+      <div class="hero-actions">
+        <button class="btn btn-red" id="btnShowreel" type="button"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>Ver showreel</button>
+        <a class="btn btn-ghost" href="#trabajos">Ver trabajos</a>
+      </div>
+    </div>
+    <div class="hero-logo" aria-hidden="true">
+      <svg class="sun-anim" viewBox="0 0 1000 1000">
+        <g clip-path="url(#solClip)" fill="#fff">
+          <rect class="b b1" x="80" y="585" width="840" height="65"/>
+          <rect class="b b2" x="80" y="710" width="840" height="65"/>
+          <rect class="b b3" x="80" y="850" width="840" height="70"/>
+          <rect class="cap" x="80" y="80" width="840" height="460"/>
+        </g>
+      </svg>
+      <p class="sun-name"><span>V</span><span>E</span><span>G</span><span>A</span><span class="sp"></span><span>F</span><span>I</span><span>L</span><span>M</span><span>S</span></p>
+    </div>
+  </div>
+  <a class="scroll" href="#trabajos" aria-label="Bajar a los trabajos"><i></i></a>
+</section>
+
+<!-- ============ TRABAJOS ============ -->
+<section class="sec" id="trabajos">
+  <div class="wrap">
+    <header class="sec-head reveal">
+      <p class="eyebrow"><b>01</b> Trabajos</p>
+      <h2>Proyectos seleccionados</h2>
+      <p class="sub">Cine documental, aéreo, fotografía y color. Haz clic en un proyecto para verlo.</p>
+    </header>
+    <div class="filters reveal" id="filters" role="group" aria-label="Filtrar proyectos">
+      <button class="chip on" data-f="todos" type="button">Todos</button>
+      <button class="chip" data-f="documental" type="button">Cine documental</button>
+      <button class="chip" data-f="drones" type="button">FPV / Drones</button>
+      <button class="chip" data-f="fotografia" type="button">Fotografía</button>
+      <button class="chip" data-f="color" type="button">Color Grading</button>
+    </div>
+    <div class="grid" id="grid"></div>
+    <noscript><p class="sub">Activa JavaScript para ver la galería de proyectos.</p></noscript>
+  </div>
+</section>
+
+<!-- ============ SOBRE MÍ Y EQUIPO ============ -->
+<section class="sec sec-alt" id="sobre-mi">
+  <div class="wrap">
+    <div class="about">
+      <div class="about-photo reveal" id="aboutPhoto">
+        <svg viewBox="0 0 1000 1000" aria-hidden="true"><use href="#sol"/></svg>
+        <span>Tu foto aquí</span>
+      </div>
+      <div class="about-copy reveal">
+        <p class="eyebrow"><b>02</b> Sobre mí</p>
+        <h2>Contar lo real con una mirada de cine.</h2>
+        <!-- EDITA ESTOS TEXTOS CON TU PROPIA HISTORIA -->
+        <p>Soy <strong>Jesús Antonio Vega Ortega</strong>, Director de Fotografía y Productor Audiovisual. Mi trabajo es contar historias reales con una imagen cuidada: lugares, personas y paisajes vistos desde el suelo y desde el aire.</p>
+        <p>Me interesa el cine documental: la luz natural, el ritmo pausado, el sonido propio de cada lugar y un color que acompaña la emoción sin imponerse.</p>
+        <p class="sig">Vega Films</p>
+      </div>
+    </div>
+
+    <div class="focus reveal">
+      <article><span class="n">01</span><h3>Luz y color</h3><p>Luz natural y color con intención. Corrección y etalonaje con estilo cinematográfico.</p></article>
+      <article><span class="n">02</span><h3>Movimiento</h3><p>Cámara en mano, dron y tomas 360° para ver cada lugar desde varios ángulos.</p></article>
+      <article><span class="n">03</span><h3>Sonido y ritmo</h3><p>Narración, música y ambiente cuidados para que cada plano tenga su tiempo.</p></article>
+    </div>
+
+    <header class="sec-head sec-head-sm reveal"><p class="eyebrow"><b>03</b> Equipo</p><h2>Con qué grabo</h2></header>
+    <div class="gear">
+      <article class="gear-card reveal">
+        <svg viewBox="0 0 100 100" aria-hidden="true"><rect x="16" y="34" width="68" height="44" rx="8"/><circle cx="50" cy="56" r="13"/><path d="M38,34 L42,24 L58,24 L62,34"/></svg>
+        <h3>Sony ZV-E10 II</h3><p>Cámara principal para video y fotografía.</p>
+      </article>
+      <article class="gear-card reveal">
+        <svg viewBox="0 0 100 100" aria-hidden="true"><rect x="43" y="44" width="14" height="12" rx="3"/><path d="M43,44 L26,28 M57,44 L74,28 M43,56 L26,72 M57,56 L74,72"/><circle cx="26" cy="28" r="10"/><circle cx="74" cy="28" r="10"/><circle cx="26" cy="72" r="10"/><circle cx="74" cy="72" r="10"/></svg>
+        <h3>DJI Flip</h3><p>Dron plegable para tomas aéreas.</p>
+      </article>
+      <article class="gear-card reveal">
+        <svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="32"/><ellipse cx="50" cy="50" rx="32" ry="12"/><path d="M50,18 A12,32 0 0 1 50,82 A12,32 0 0 1 50,18"/></svg>
+        <h3>Insta360 X4 Air</h3><p>Cámara 360° para perspectivas inmersivas y encuadres libres.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACTO ============ -->
+<section class="sec" id="contacto">
+  <div class="wrap contact">
+    <div class="contact-copy reveal">
+      <p class="eyebrow"><b>04</b> Contacto</p>
+      <h2>Hablemos de tu próximo proyecto.</h2>
+      <p class="sub">Cuéntame qué tienes en mente: tipo de video, lugar y fecha. Te respondo lo antes posible.</p>
+      <ul class="links" id="links"></ul>
+    </div>
+    <form class="form reveal" id="form" novalidate>
+      <div class="field"><label for="f-nombre">Nombre</label><input id="f-nombre" name="nombre" type="text" autocomplete="name" required></div>
+      <div class="field"><label for="f-correo">Correo</label><input id="f-correo" name="correo" type="email" autocomplete="email" required></div>
+      <div class="field"><label for="f-tipo">Tipo de proyecto</label>
+        <select id="f-tipo" name="tipo">
+          <option>Cine documental</option><option>FPV / Drones</option><option>Fotografía</option><option>Color Grading</option><option>Otro</option>
+        </select></div>
+      <div class="field"><label for="f-msg">Mensaje</label><textarea id="f-msg" name="mensaje" rows="5" required></textarea></div>
+      <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn btn-red" type="submit">Enviar mensaje</button>
+      <p class="status" id="status" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <span class="brand"><svg viewBox="0 0 1000 1000" width="22" height="22" aria-hidden="true"><use href="#sol"/></svg> VEGA FILMS</span>
+    <span class="mut">© <span id="year">2026</span> Jesús Antonio Vega Ortega · Todos los derechos reservados</span>
+    <a href="#inicio" class="mut">Volver arriba ↑</a>
+  </div>
+</footer>
+
+<!-- ============ VENTANAS (showreel y proyecto) ============ -->
+<dialog id="dlg" aria-label="Detalle">
+  <button class="dlg-x" id="dlgX" type="button" aria-label="Cerrar">×</button>
+  <div class="dlg-body" id="dlgBody"></div>
+</dialog>
+
+<script src="js/config.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

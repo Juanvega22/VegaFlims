@@ -1,0 +1,2 @@
+Opcional: un video corto en bucle para el fondo de la portada (mp4, sin sonido, menos de 10 MB) -> heroVideo en js/config.js
+Para el showreel es mejor un enlace de YouTube o Vimeo (showreel en js/config.js).

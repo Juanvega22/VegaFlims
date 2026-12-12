@@ -1,0 +1,33 @@
+VEGA FILMS · SITIO WEB  (HTML + CSS + JavaScript, sin instalar nada)
+
+ABRIRLO: doble clic en index.html (se abre en tu navegador).
+VISTA PREVIA EN LINEA: https://claude.ai/artifact/JR6Sm5Gmp2eB5ZSoh3myMR  (privada: solo tu hasta que decidas compartirla)
+COLOR DE ACENTO: en js/config.js, campo "acento": "ambar" (por defecto), "blanco", "azul", "cobre" o un color hexadecimal como "#5BB6A6".
+
+ESTRUCTURA
+  index.html          Todos los TEXTOS del sitio (portada, sobre mi, equipo, contacto). Busca los comentarios <!-- EDITA ... -->.
+  js/config.js        Correo, WhatsApp, redes, showreel, video de portada, foto, formulario y la lista de PROYECTOS.
+  css/style.css       Colores (arriba del archivo: --red, --bg ...), tamanos y diseno.
+  js/main.js          Comportamiento (no hace falta tocarlo).
+  assets/img, assets/video   Pon aqui tus fotos y videos y escribe su ruta en config.js.
+  herramientas/       Estudio Vega Films (version offline) para crear etiquetas, titulos, portadas y logo animados.
+
+QUE EDITAR PRIMERO
+  1) js/config.js: correo, whatsapp, redes, showreel (enlace de YouTube/Vimeo), proyectos (imagen y video de cada uno).
+  2) index.html: textos de "Sobre mi" y frases de la portada.
+  3) assets/img: tu foto (fotoSobreMi en config.js) y las miniaturas de los proyectos.
+
+FORMULARIO DE CONTACTO
+  Un sitio estatico no puede enviar correos por si solo. Dos opciones (en config.js):
+  - formularioEndpoint vacio: al enviar se abre tu correo con el mensaje listo.
+  - Pega un enlace de Formspree (formspree.io, gratis para pocos mensajes) y los mensajes llegan a tu correo sin salir del sitio.
+
+PUBLICARLO (cualquiera de estas, todas funcionan con archivos estaticos)
+  - Netlify Drop (app.netlify.com/drop): arrastra la carpeta completa y te da un enlace. Luego puedes poner tu dominio.
+  - GitHub Pages: sube la carpeta a un repositorio y activa Pages en Settings.
+  - Vercel o Cloudflare Pages: importa la carpeta; sin configuracion especial.
+  - Hosting tradicional (Hostinger, GoDaddy...): sube el contenido por el administrador de archivos a public_html.
+  Al subirlo, mantén index.html en la raiz y las carpetas css, js y assets junto a el.
+
+TIPOGRAFIA: el sitio carga Inter desde Google Fonts (necesita internet). Sin internet usa una letra del sistema.
+Los textos de "Sobre mi" y "Enfoque" son de ejemplo: cambialos por tu propia historia.
