@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://juanvega22.github.io/VegaFilms/sitemap.xml

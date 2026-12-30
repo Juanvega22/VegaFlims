@@ -1,189 +1,397 @@
 <!DOCTYPE html>
-<html lang="es" class="no-js">
+<html lang="es-CO">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Vega Films · Jesús Antonio Vega Ortega — Director de Fotografía y Productor Audiovisual</title>
-<meta name="description" content="Vega Films: cine documental, tomas aéreas con dron, fotografía y color grading. Jesús Antonio Vega Ortega, Director de Fotografía y Productor Audiovisual.">
-<meta name="theme-color" content="#0a0a0a">
+<title>Vega Films · Jesús Antonio Vega Ortega | Cine Documental, Dron y Fotografía en Sahagún, Córdoba</title>
+<meta name="claude:search" content="Portafolio de VEGA FILMS, productora audiovisual de Sahagún, Córdoba, Colombia. Muestra proyectos de cine documental, tomas aéreas con dron y fotografía, servicios, equipo técnico y un formulario para cotizar. Modo oscuro editorial con titulares en serif y acento bronce. Sitio de portafolio de director de fotografía.">
+<meta name="description" content="VEGA FILMS: cine documental, tomas aéreas con dron (VEGA AERIALS), fotografía y color grading en Sahagún, Córdoba. Cobertura en Córdoba, Sucre, el Caribe y proyectos nacionales en Colombia.">
+<meta name="theme-color" content="#0B0B0D">
+<meta name="author" content="Jesús Antonio Vega Ortega">
+<link rel="canonical" href="https://juanvega22.github.io/VegaFilms/">
+
 <meta property="og:type" content="website">
-<meta property="og:title" content="Vega Films · Director de Fotografía y Productor Audiovisual">
-<meta property="og:description" content="Cine documental, drones, fotografía y color grading.">
-<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<meta property="og:locale" content="es_CO">
+<meta property="og:site_name" content="VEGA FILMS">
+<meta property="og:title" content="VEGA FILMS · Cine documental, dron y fotografía en Sahagún, Córdoba">
+<meta property="og:description" content="Imágenes que se sienten como cine. Cine documental, tomas aéreas, fotografía y color grading en Córdoba, Sucre, el Caribe y Colombia.">
+<meta property="og:url" content="https://juanvega22.github.io/VegaFilms/">
+<meta property="og:image" content="https://juanvega22.github.io/VegaFilms/assets/og-vegafilms.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="VEGA FILMS · Cine documental, dron y fotografía">
+<meta name="twitter:description" content="Imágenes que se sienten como cine. Sahagún, Córdoba, Colombia.">
+<meta name="twitter:image" content="https://juanvega22.github.io/VegaFilms/assets/og-vegafilms.jpg">
+
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css">
-<script>document.documentElement.className='js';</script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400;1,600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+
+<!-- TODO: cuando tengas más redes, agrega sus URLs en "sameAs" (TikTok, YouTube). Quita las que no uses. -->
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":"Jesús Antonio Vega Ortega","jobTitle":"Director de Fotografía y Productor Audiovisual","worksFor":{"@type":"Organization","name":"Vega Films"}}
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "VEGA FILMS",
+  "url": "https://juanvega22.github.io/VegaFilms/",
+  "image": "https://juanvega22.github.io/VegaFilms/assets/og-vegafilms.jpg",
+  "logo": "https://juanvega22.github.io/VegaFilms/assets/logo-vegafilms.svg",
+  "description": "Producción audiovisual: cine documental, tomas aéreas con dron (VEGA AERIALS), fotografía y color grading.",
+  "address": { "@type": "PostalAddress", "addressLocality": "Sahagún", "addressRegion": "Córdoba", "addressCountry": "CO" },
+  "areaServed": [
+    { "@type": "AdministrativeArea", "name": "Córdoba, Colombia" },
+    { "@type": "AdministrativeArea", "name": "Sucre, Colombia" },
+    { "@type": "AdministrativeArea", "name": "Región Caribe, Colombia" },
+    { "@type": "Country", "name": "Colombia" }
+  ],
+  "founder": { "@type": "Person", "name": "Jesús Antonio Vega Ortega", "jobTitle": "Director de Fotografía y Productor Audiovisual" },
+  "sameAs": ["https://www.instagram.com/vegafilmsprod"]
+}
 </script>
 </head>
 <body>
 <a class="skip" href="#trabajos">Saltar al contenido</a>
-<div class="grain" aria-hidden="true"></div>
 
-<!-- ============ NAVEGACIÓN ============ -->
+<!-- ============ HEADER ============ -->
 <header class="nav" id="nav">
-  <a class="brand" href="#inicio" aria-label="Vega Films, inicio">
-    <svg viewBox="0 0 1000 1000" width="30" height="30" aria-hidden="true"><use href="#sol"/></svg>
-    <span>VEGA FILMS</span>
-  </a>
-  <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
-  <nav id="menu" class="menu" aria-label="Principal">
-    <a href="#trabajos">Trabajos</a>
-    <a href="#sobre-mi">Sobre mí</a>
-    <a href="#contacto">Contacto</a>
-    <a class="menu-cta" href="#contacto">Hablemos</a>
-  </nav>
+  <div class="wrap nav-in">
+    <a class="brand" href="#inicio" aria-label="VEGA FILMS, inicio">
+      <!-- Logo vectorial: reemplaza assets/logo-vegafilms.svg si cambia -->
+      <img src="assets/logo-vegafilms.svg" width="32" height="32" alt="">
+      <span>VEGA FILMS</span>
+    </a>
+    <button class="burger" id="burger" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
+    <nav id="menu" class="menu" aria-label="Principal">
+      <a href="#trabajos">Trabajos</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#sobre-mi">Sobre mí</a>
+      <a href="#equipo">Equipo</a>
+      <a class="cta" href="#contacto">Hablemos</a>
+    </nav>
+  </div>
 </header>
 
-<!-- Símbolo del logo (sol con franjas), reutilizado en todo el sitio -->
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <defs>
-    <clipPath id="solClip"><circle cx="500" cy="500" r="420"/></clipPath>
-    <symbol id="sol" viewBox="0 0 1000 1000">
-      <g clip-path="url(#solClip)" fill="currentColor">
-        <rect x="80" y="80" width="840" height="460"/><rect x="80" y="585" width="840" height="65"/>
-        <rect x="80" y="710" width="840" height="65"/><rect x="80" y="850" width="840" height="70"/>
-      </g>
-    </symbol>
-  </defs>
-</svg>
-
 <main>
-<!-- ============ PORTADA ============ -->
-<section class="hero" id="inicio">
-  <video class="hero-video" id="heroVideo" muted loop playsinline preload="none" aria-hidden="true"></video>
+<!-- ============ HERO ============ -->
+<section class="hero" id="inicio" aria-labelledby="h-hero">
+  <!-- TODO: reemplaza assets/hero.webp por un fotograma cinematográfico tuyo (1600×900, WebP, menos de 200 KB). -->
+  <img class="hero-bg" src="assets/hero.webp" width="1600" height="900" alt="" fetchpriority="high" decoding="async">
   <div class="hero-shade" aria-hidden="true"></div>
-  <div class="wrap hero-grid">
-    <div class="hero-copy">
-      <p class="kicker"><span class="rec" aria-hidden="true"></span>Director de Fotografía · Productor Audiovisual</p>
-      <h1>Imágenes que se sienten como <em>cine</em>.</h1>
-      <p class="hero-name">Jesús Antonio Vega Ortega</p>
-      <p class="hero-lead">Cine documental, tomas aéreas, fotografía y color. Historias reales contadas con luz, movimiento y sonido cuidados.</p>
-      <div class="hero-actions">
-        <button class="btn btn-red" id="btnShowreel" type="button"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>Ver showreel</button>
-        <a class="btn btn-ghost" href="#trabajos">Ver trabajos</a>
-      </div>
-    </div>
-    <div class="hero-logo" aria-hidden="true">
-      <svg class="sun-anim" viewBox="0 0 1000 1000">
-        <g clip-path="url(#solClip)" fill="#fff">
-          <rect class="b b1" x="80" y="585" width="840" height="65"/>
-          <rect class="b b2" x="80" y="710" width="840" height="65"/>
-          <rect class="b b3" x="80" y="850" width="840" height="70"/>
-          <rect class="cap" x="80" y="80" width="840" height="460"/>
-        </g>
-      </svg>
-      <p class="sun-name"><span>V</span><span>E</span><span>G</span><span>A</span><span class="sp"></span><span>F</span><span>I</span><span>L</span><span>M</span><span>S</span></p>
+  <div class="wrap hero-in">
+    <p class="eyebrow">Director de Fotografía · Productor Audiovisual · Sahagún, Córdoba</p>
+    <h1 id="h-hero">Imágenes que se sienten como <em>cine.</em></h1>
+    <p class="hero-name">Jesús Antonio Vega Ortega</p>
+    <p class="hero-lead">Cine documental, tomas aéreas, fotografía y color. Historias reales contadas con luz, movimiento y sonido cuidados.</p>
+    <div class="actions">
+      <button class="btn btn-primary" id="btnShowreel" type="button" aria-haspopup="dialog">Ver showreel</button>
+      <a class="btn btn-ghost" href="#trabajos">Ver trabajos</a>
     </div>
   </div>
-  <a class="scroll" href="#trabajos" aria-label="Bajar a los trabajos"><i></i></a>
 </section>
 
-<!-- ============ TRABAJOS ============ -->
-<section class="sec" id="trabajos">
+<!-- ============ 01 TRABAJOS (HTML estático) ============ -->
+<section class="sec" id="trabajos" aria-labelledby="h-trabajos">
   <div class="wrap">
-    <header class="sec-head reveal">
-      <p class="eyebrow"><b>01</b> Trabajos</p>
-      <h2>Proyectos seleccionados</h2>
-      <p class="sub">Cine documental, aéreo, fotografía y color. Haz clic en un proyecto para verlo.</p>
+    <header class="sec-head">
+      <p class="label"><span>01</span> / Trabajos</p>
+      <h2 id="h-trabajos">Proyectos <em>seleccionados</em></h2>
+      <p class="sub">Haz clic en un proyecto para verlo en grande.</p>
     </header>
-    <div class="filters reveal" id="filters" role="group" aria-label="Filtrar proyectos">
-      <button class="chip on" data-f="todos" type="button">Todos</button>
-      <button class="chip" data-f="documental" type="button">Cine documental</button>
-      <button class="chip" data-f="drones" type="button">FPV / Drones</button>
-      <button class="chip" data-f="fotografia" type="button">Fotografía</button>
-      <button class="chip" data-f="color" type="button">Color Grading</button>
+
+    <div class="filters" id="filters" role="group" aria-label="Filtrar proyectos por categoría">
+      <button class="pill" type="button" data-f="todos" aria-current="true">Todos</button>
+      <button class="pill" type="button" data-f="documental">Cine documental</button>
+      <button class="pill" type="button" data-f="aereo">Dron y aéreo</button>
+      <button class="pill" type="button" data-f="fotografia">Fotografía</button>
+      <button class="pill" type="button" data-f="color">Color Grading</button>
     </div>
-    <div class="grid" id="grid"></div>
-    <noscript><p class="sub">Activa JavaScript para ver la galería de proyectos.</p></noscript>
+
+    <!-- TODO: por cada proyecto real cambia la imagen (assets/proy-*.webp, 960×540), el título, la ubicación y,
+         si tienes video, agrega data-video="URL de YouTube/Vimeo o archivo .mp4" al <button class="card-open">. -->
+    <ul class="grid" id="grid">
+      <li class="card wide" data-cat="documental">
+        <button class="card-open" type="button" aria-label="Ver proyecto: Mompox, cine documental"
+                data-title="Mompox, cine documental" data-cat-label="Cine documental" data-loc="Santa Cruz de Mompox, Bolívar"
+                data-desc="El pueblo detenido en el tiempo, contado con dron, cámara y narración." data-video="">
+          <img src="assets/proy-mompox.webp" width="960" height="540" loading="lazy" decoding="async" alt="Vista de Santa Cruz de Mompox, proyecto de cine documental de VEGA FILMS (imagen de ejemplo)">
+          <span class="ov"></span>
+          <span class="txt"><span class="tag">Cine documental</span><span class="t">Mompox, cine documental</span><span class="loc">Santa Cruz de Mompox, Bolívar</span></span>
+        </button>
+      </li>
+      <li class="card" data-cat="aereo">
+        <button class="card-open" type="button" aria-label="Ver proyecto: Tomas aéreas con dron"
+                data-title="Tomas aéreas con dron" data-cat-label="Dron y aéreo" data-loc="Córdoba, Colombia"
+                data-desc="Perspectivas aéreas estabilizadas para territorio, eventos y turismo. VEGA AERIALS." data-video="">
+          <img src="assets/proy-aereo.webp" width="960" height="540" loading="lazy" decoding="async" alt="Toma aérea con dron en Córdoba, Colombia, de VEGA AERIALS (imagen de ejemplo)">
+          <span class="ov"></span>
+          <span class="txt"><span class="tag">Dron y aéreo</span><span class="t">Tomas aéreas con dron</span><span class="loc">Córdoba, Colombia</span></span>
+        </button>
+      </li>
+      <li class="card" data-cat="fotografia">
+        <button class="card-open" type="button" aria-label="Ver proyecto: Fotografía de lugares"
+                data-title="Fotografía de lugares" data-cat-label="Fotografía" data-loc="Córdoba, Colombia"
+                data-desc="Luz natural, arquitectura y paisaje." data-video="">
+          <img src="assets/proy-foto.webp" width="960" height="540" loading="lazy" decoding="async" alt="Fotografía de arquitectura y paisaje de VEGA FILMS (imagen de ejemplo)">
+          <span class="ov"></span>
+          <span class="txt"><span class="tag">Fotografía</span><span class="t">Fotografía de lugares</span><span class="loc">Córdoba, Colombia</span></span>
+        </button>
+      </li>
+      <li class="card" data-cat="color">
+        <button class="card-open" type="button" aria-label="Ver proyecto: Antes y después del color"
+                data-title="Antes y después del color" data-cat-label="Color Grading" data-loc="Colombia"
+                data-desc="Corrección y etalonaje con estilo cinematográfico." data-video="">
+          <img src="assets/proy-color.webp" width="960" height="540" loading="lazy" decoding="async" alt="Comparación antes y después de color grading, VEGA FILMS (imagen de ejemplo)">
+          <span class="ov"></span>
+          <span class="txt"><span class="tag">Color Grading</span><span class="t">Antes y después del color</span><span class="loc">Colombia</span></span>
+        </button>
+      </li>
+      <li class="card" data-cat="aereo">
+        <button class="card-open" type="button" aria-label="Ver proyecto: Recorridos 360 grados"
+                data-title="Recorridos 360°" data-cat-label="Dron y aéreo" data-loc="Colombia"
+                data-desc="Encuadres libres y perspectivas inmersivas con cámara 360°." data-video="">
+          <img src="assets/proy-360.webp" width="960" height="540" loading="lazy" decoding="async" alt="Captura de un recorrido en 360 grados de VEGA FILMS (imagen de ejemplo)">
+          <span class="ov"></span>
+          <span class="txt"><span class="tag">Dron y aéreo</span><span class="t">Recorridos 360°</span><span class="loc">Colombia</span></span>
+        </button>
+      </li>
+    </ul>
+    <p class="note" id="gridEmpty" hidden>No hay proyectos en esta categoría todavía.</p>
   </div>
 </section>
 
-<!-- ============ SOBRE MÍ Y EQUIPO ============ -->
-<section class="sec sec-alt" id="sobre-mi">
+<!-- ============ 02 SERVICIOS ============ -->
+<section class="sec sec-alt" id="servicios" aria-labelledby="h-servicios">
+  <div class="wrap">
+    <header class="sec-head">
+      <p class="label"><span>02</span> / Servicios</p>
+      <h2 id="h-servicios">Servicios <em>especializados</em></h2>
+    </header>
+    <div class="services">
+      <article class="svc">
+        <h3>Cine documental e institucional</h3>
+        <p>Historias reales, entrevistas, registro de campo, narrativa y montaje.</p>
+        <button class="link-btn" type="button" data-tipo="Cine documental">Cotizar →</button>
+      </article>
+      <article class="svc">
+        <h3>Tomas aéreas y dron <small>VEGA AERIALS</small></h3>
+        <p>Vuelos estabilizados 4K y formato vertical para marcas, territorio, eventos y turismo.</p>
+        <button class="link-btn" type="button" data-tipo="Dron y aéreo">Cotizar →</button>
+      </article>
+      <article class="svc">
+        <h3>Fotografía y color grading</h3>
+        <p>Cobertura editorial, retratos, eventos y etalonaje cinematográfico.</p>
+        <button class="link-btn" type="button" data-tipo="Fotografía">Cotizar →</button>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 03 SOBRE MÍ ============ -->
+<section class="sec" id="sobre-mi" aria-labelledby="h-sobre">
   <div class="wrap">
     <div class="about">
-      <div class="about-photo reveal" id="aboutPhoto">
-        <svg viewBox="0 0 1000 1000" aria-hidden="true"><use href="#sol"/></svg>
-        <span>Tu foto aquí</span>
-      </div>
-      <div class="about-copy reveal">
-        <p class="eyebrow"><b>02</b> Sobre mí</p>
-        <h2>Contar lo real con una mirada de cine.</h2>
-        <!-- EDITA ESTOS TEXTOS CON TU PROPIA HISTORIA -->
-        <p>Soy <strong>Jesús Antonio Vega Ortega</strong>, Director de Fotografía y Productor Audiovisual. Mi trabajo es contar historias reales con una imagen cuidada: lugares, personas y paisajes vistos desde el suelo y desde el aire.</p>
-        <p>Me interesa el cine documental: la luz natural, el ritmo pausado, el sonido propio de cada lugar y un color que acompaña la emoción sin imponerse.</p>
-        <p class="sig">Vega Films</p>
+      <figure class="about-photo">
+        <!-- TODO: sube tu foto real a assets/jesus-campo.webp (800×1000, WebP). Ahora hay una imagen de relleno. -->
+        <img src="assets/jesus-campo.webp" width="800" height="1000" loading="lazy" decoding="async"
+             alt="Jesús Antonio Vega Ortega grabando en campo con cámara y dron">
+      </figure>
+      <div class="about-copy">
+        <p class="label"><span>03</span> / Sobre mí</p>
+        <h2 id="h-sobre">Contar lo real con una mirada de <em>cine.</em></h2>
+        <!-- TODO: ajusta el texto con tu voz si quieres cambiar algo. -->
+        <p>Soy <strong>Jesús Antonio Vega Ortega</strong>, Director de Fotografía y Productor Audiovisual. Vivo y trabajo en <strong>Sahagún, Córdoba, Colombia</strong>, y cubro Córdoba, Sucre, el Caribe y proyectos nacionales.</p>
+        <p>Me interesa el cine documental: la luz natural, el ritmo pausado, el sonido propio de cada lugar y un color que acompaña la emoción sin imponerse. Cuento historias reales desde el suelo y desde el aire.</p>
+        <ul class="chips" aria-label="Datos de confianza">
+          <li class="chip">Sahagún, Córdoba · Colombia</li>
+          <li class="chip chip-trust">Dron registrado ante Aerocivil <span id="ruas" hidden></span></li>
+        </ul>
+        <p class="sig">VEGA FILMS · VEGA AERIALS</p>
       </div>
     </div>
 
-    <div class="focus reveal">
-      <article><span class="n">01</span><h3>Luz y color</h3><p>Luz natural y color con intención. Corrección y etalonaje con estilo cinematográfico.</p></article>
-      <article><span class="n">02</span><h3>Movimiento</h3><p>Cámara en mano, dron y tomas 360° para ver cada lugar desde varios ángulos.</p></article>
-      <article><span class="n">03</span><h3>Sonido y ritmo</h3><p>Narración, música y ambiente cuidados para que cada plano tenga su tiempo.</p></article>
+    <div class="pillars">
+      <article><p class="n">01 / Luz y color</p><p>Luz natural y color con intención. Corrección y etalonaje con estilo cinematográfico.</p></article>
+      <article><p class="n">02 / Movimiento</p><p>Cámara en mano, dron y tomas 360° para ver cada lugar desde varios ángulos.</p></article>
+      <article><p class="n">03 / Sonido y ritmo</p><p>Narración, música y ambiente cuidados para que cada plano tenga su tiempo.</p></article>
     </div>
 
-    <header class="sec-head sec-head-sm reveal"><p class="eyebrow"><b>03</b> Equipo</p><h2>Con qué grabo</h2></header>
-    <div class="gear">
-      <article class="gear-card reveal">
-        <svg viewBox="0 0 100 100" aria-hidden="true"><rect x="16" y="34" width="68" height="44" rx="8"/><circle cx="50" cy="56" r="13"/><path d="M38,34 L42,24 L58,24 L62,34"/></svg>
-        <h3>Sony ZV-E10 II</h3><p>Cámara principal para video y fotografía.</p>
-      </article>
-      <article class="gear-card reveal">
-        <svg viewBox="0 0 100 100" aria-hidden="true"><rect x="43" y="44" width="14" height="12" rx="3"/><path d="M43,44 L26,28 M57,44 L74,28 M43,56 L26,72 M57,56 L74,72"/><circle cx="26" cy="28" r="10"/><circle cx="74" cy="28" r="10"/><circle cx="26" cy="72" r="10"/><circle cx="74" cy="72" r="10"/></svg>
-        <h3>DJI Flip</h3><p>Dron plegable para tomas aéreas.</p>
-      </article>
-      <article class="gear-card reveal">
-        <svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="32"/><ellipse cx="50" cy="50" rx="32" ry="12"/><path d="M50,18 A12,32 0 0 1 50,82 A12,32 0 0 1 50,18"/></svg>
-        <h3>Insta360 X4 Air</h3><p>Cámara 360° para perspectivas inmersivas y encuadres libres.</p>
-      </article>
+    <div class="exp">
+      <h3>Experiencia destacada</h3>
+      <!-- TODO: edita esta lista con tus coberturas reales. Quita o agrega <li>. -->
+      <ul>
+        <li>Cobertura de eventos culturales</li>
+        <li>Cobertura de graduaciones</li>
+        <li>Producción en Santa Cruz de Mompox</li>
+        <li>Producción en Medellín</li>
+        <!-- TODO opcional: descomenta si decides listarlos.
+        <li>CartonNet</li>
+        <li>Ecoacción San Roque</li>
+        -->
+      </ul>
     </div>
+
+    <!-- TODO: cuando tengas 2–3 testimonios REALES con permiso de quien los dio, descomenta y reemplaza.
+    <section class="testimonios" aria-labelledby="h-testi">
+      <h3 id="h-testi">Lo que dicen quienes trabajaron conmigo</h3>
+      <blockquote><p>"[TESTIMONIO REAL]"</p><footer>[Nombre, cargo o proyecto]</footer></blockquote>
+    </section>
+    -->
   </div>
 </section>
 
-<!-- ============ CONTACTO ============ -->
-<section class="sec" id="contacto">
-  <div class="wrap contact">
-    <div class="contact-copy reveal">
-      <p class="eyebrow"><b>04</b> Contacto</p>
-      <h2>Hablemos de tu próximo proyecto.</h2>
-      <p class="sub">Cuéntame qué tienes en mente: tipo de video, lugar y fecha. Te respondo lo antes posible.</p>
-      <ul class="links" id="links"></ul>
+<!-- ============ 04 EQUIPO ============ -->
+<section class="sec sec-alt" id="equipo" aria-labelledby="h-equipo">
+  <div class="wrap">
+    <header class="sec-head">
+      <p class="label"><span>04</span> / Equipo</p>
+      <h2 id="h-equipo">Tecnología al servicio de la <em>narrativa</em></h2>
+    </header>
+    <div class="gear">
+      <article class="gear-card"><h4>Sony ZV-E10 II</h4><p>Cámara principal para video y fotografía.</p>
+        <ul class="tags sm"><li>Tamron 17-70 mm f/2.8</li><li>Sony FE 50 mm f/1.8</li><li>16-50 mm OSS</li></ul></article>
+      <article class="gear-card"><h4>DJI Flip</h4><p>Dron plegable estabilizado, con control con pantalla DJI RC 2.</p>
+        <ul class="tags sm"><li>249 g</li><li>1/1.3" 48 MP</li><li>4K 60/100 fps</li><li>D-Log M</li><li>Vertical 2.7K</li><li>Transmisión O4</li></ul></article>
+      <article class="gear-card"><h4>Insta360 X4 Air</h4><p>Cámara 360° para perspectivas inmersivas y encuadres libres.</p>
+        <ul class="tags sm"><li>360°</li></ul></article>
     </div>
-    <form class="form reveal" id="form" novalidate>
-      <div class="field"><label for="f-nombre">Nombre</label><input id="f-nombre" name="nombre" type="text" autocomplete="name" required></div>
-      <div class="field"><label for="f-correo">Correo</label><input id="f-correo" name="correo" type="email" autocomplete="email" required></div>
+    <h3 class="sub-h">Postproducción</h3>
+    <ul class="tags"><li>DaVinci Resolve</li><li>Lightroom</li><li>CapCut</li></ul>
+  </div>
+</section>
+
+<!-- ============ 05 CONTACTO ============ -->
+<section class="sec" id="contacto" aria-labelledby="h-contacto">
+  <div class="wrap contact">
+    <div class="contact-copy">
+      <p class="label"><span>05</span> / Contacto</p>
+      <h2 id="h-contacto">Hablemos de tu próximo <em>proyecto.</em></h2>
+      <p class="sub">Cuéntame qué tipo de proyecto tienes, el lugar y la fecha. Te respondo lo antes posible.</p>
+
+      <!-- TODO: reemplaza [TU_WHATSAPP] por tu número con indicativo, sin espacios ni +. Ej.: 57300XXXXXXX. También puedes ponerlo en script.js (CONFIG.whatsapp). -->
+      <a class="btn btn-primary btn-wa" data-wa="1" target="_blank" rel="noopener noreferrer"
+         href="https://wa.me/57[TU_WHATSAPP]?text=Hola%20Jes%C3%BAs%2C%20vi%20tu%20portafolio%20Vega%20Films%20y%20quiero%20cotizar%20un%20proyecto.">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.2-4.6-4.1-4.7-4.3-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.3.5-.4.4c-.1.2-.3.3-.1.6.2.3.7 1.2 1.5 1.9 1 .9 1.900 1.200 2.200 1.300.3.1.4.1.6-.1l.8-.9c.2-.3.4-.2.600-.1l1.900.9c.3.1.5.2.5.3.1.2.1.8-.1 1.400Z"/></svg>
+        Escribir por WhatsApp</a>
+
+      <ul class="links">
+        <!-- TODO: reemplaza [TU_CORREO] por tu correo real. -->
+        <li><a href="mailto:[TU_CORREO]" data-mail="1"><span>Correo</span><b data-mailtxt="1">[TU_CORREO]</b></a></li>
+        <li class="socials">
+          <!-- TODO: reemplaza [URL_YOUTUBE] y [URL_TIKTOK] por tus enlaces reales. -->
+          <a href="https://www.instagram.com/vegafilmsprod" target="_blank" rel="noopener noreferrer" aria-label="Instagram de VEGA FILMS">
+            <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.2" cy="6.8" r="1.2" fill="currentColor"/></svg></a>
+          <a href="[URL_YOUTUBE]" target="_blank" rel="noopener noreferrer" aria-label="YouTube de VEGA FILMS">
+            <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><rect x="2.5" y="5.5" width="19" height="13" rx="4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M10 9.5v5l4.5-2.5z" fill="currentColor"/></svg></a>
+          <a href="[URL_TIKTOK]" target="_blank" rel="noopener noreferrer" aria-label="TikTok de VEGA FILMS">
+            <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M14 3v11.2a3.700 3.700 0 1 1-3.700-3.700M14 3c.3 2.500 1.900 4.100 4.500 4.300" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></a>
+        </li>
+        <li class="loc-line">Sahagún, Córdoba · Colombia</li>
+      </ul>
+    </div>
+
+    <form class="form" id="form" novalidate>
+      <!-- TODO: crea tu clave gratis en web3forms.com y ponla en script.js (CONFIG.web3formsKey). -->
+      <div class="field"><label for="f-nombre">Nombre <span aria-hidden="true">*</span></label>
+        <input id="f-nombre" name="nombre" type="text" autocomplete="name" required></div>
+      <div class="field"><label for="f-correo">Correo electrónico <span aria-hidden="true">*</span></label>
+        <input id="f-correo" name="correo" type="email" autocomplete="email" required></div>
+      <div class="field"><label for="f-tel">WhatsApp / teléfono <small>(opcional)</small></label>
+        <input id="f-tel" name="telefono" type="tel" autocomplete="tel" inputmode="tel"></div>
       <div class="field"><label for="f-tipo">Tipo de proyecto</label>
         <select id="f-tipo" name="tipo">
-          <option>Cine documental</option><option>FPV / Drones</option><option>Fotografía</option><option>Color Grading</option><option>Otro</option>
+          <option>Cine documental</option><option>Dron y aéreo</option><option>Fotografía</option><option>Color Grading</option><option>Otro</option>
         </select></div>
-      <div class="field"><label for="f-msg">Mensaje</label><textarea id="f-msg" name="mensaje" rows="5" required></textarea></div>
-      <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
-      <button class="btn btn-red" type="submit">Enviar mensaje</button>
+      <div class="row2">
+        <div class="field"><label for="f-lugar">Lugar / ciudad</label>
+          <input id="f-lugar" name="lugar" type="text" autocomplete="off"></div>
+        <div class="field"><label for="f-fecha">Fecha tentativa</label>
+          <input id="f-fecha" name="fecha" type="date"></div>
+      </div>
+      <div class="field"><label for="f-msg">Mensaje <span aria-hidden="true">*</span></label>
+        <textarea id="f-msg" name="mensaje" rows="5" required></textarea></div>
+      <input class="hp" type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <div class="consent">
+        <input id="f-ok" name="autorizacion" type="checkbox" required>
+        <label for="f-ok">Autorizo el tratamiento de mis datos personales únicamente para responder esta solicitud de cotización, conforme a la Ley 1581 de 2012. <button type="button" class="link-btn inline" data-open-privacy>Ver política de datos</button></label>
+      </div>
+      <button class="btn btn-primary" id="btnSend" type="submit">Enviar mensaje</button>
       <p class="status" id="status" role="status" aria-live="polite"></p>
     </form>
   </div>
 </section>
 </main>
 
+<!-- ============ FOOTER ============ -->
 <footer class="foot">
-  <div class="wrap foot-in">
-    <span class="brand"><svg viewBox="0 0 1000 1000" width="22" height="22" aria-hidden="true"><use href="#sol"/></svg> VEGA FILMS</span>
-    <span class="mut">© <span id="year">2026</span> Jesús Antonio Vega Ortega · Todos los derechos reservados</span>
-    <a href="#inicio" class="mut">Volver arriba ↑</a>
+  <div class="wrap foot-grid">
+    <div>
+      <p class="foot-brand"><img src="assets/logo-vegafilms.svg" width="26" height="26" alt=""> VEGA FILMS <span>·</span> VEGA AERIALS</p>
+      <p class="mut">Sahagún, Córdoba, Colombia</p>
+    </div>
+    <ul class="foot-links">
+      <li><a href="mailto:[TU_CORREO]" data-mail="1"><span data-mailtxt="1">[TU_CORREO]</span></a></li>
+      <li><a href="https://wa.me/57[TU_WHATSAPP]" data-wa-plain="1" target="_blank" rel="noopener noreferrer">WhatsApp</a></li>
+      <li><button type="button" class="link-btn" data-open-privacy>Política de datos</button></li>
+    </ul>
+    <div class="socials">
+      <a href="https://www.instagram.com/vegafilmsprod" target="_blank" rel="noopener noreferrer" aria-label="Instagram de VEGA FILMS">
+        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.2" cy="6.8" r="1.2" fill="currentColor"/></svg></a>
+      <a href="[URL_YOUTUBE]" target="_blank" rel="noopener noreferrer" aria-label="YouTube de VEGA FILMS">
+        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><rect x="2.5" y="5.5" width="19" height="13" rx="4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M10 9.5v5l4.5-2.5z" fill="currentColor"/></svg></a>
+      <a href="[URL_TIKTOK]" target="_blank" rel="noopener noreferrer" aria-label="TikTok de VEGA FILMS">
+        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M14 3v11.2a3.700 3.700 0 1 1-3.700-3.700M14 3c.3 2.500 1.900 4.100 4.500 4.300" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></a>
+    </div>
+  </div>
+  <div class="wrap foot-bottom">
+    <span>© 2026 Jesús Antonio Vega Ortega · Todos los derechos reservados</span>
+    <a href="#inicio">Volver arriba ↑</a>
   </div>
 </footer>
 
-<!-- ============ VENTANAS (showreel y proyecto) ============ -->
-<dialog id="dlg" aria-label="Detalle">
-  <button class="dlg-x" id="dlgX" type="button" aria-label="Cerrar">×</button>
-  <div class="dlg-body" id="dlgBody"></div>
+<!-- Botón flotante de WhatsApp -->
+<a class="wa-float" data-wa-plain="1" href="https://wa.me/57[TU_WHATSAPP]?text=Hola%20Jes%C3%BAs%2C%20vi%20tu%20portafolio%20Vega%20Films%20y%20quiero%20cotizar%20un%20proyecto." target="_blank" rel="noopener noreferrer" aria-label="Escribir por WhatsApp a Vega Films">
+  <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.600 15.100L2 22l5-1.300A10 10 0 1 0 12 2Zm5.200 14.200c-.2.600-1.300 1.200-1.800 1.200-.5.100-1 .2-3.300-.7-2.800-1.200-4.600-4.100-4.700-4.300-.1-.2-1.100-1.500-1.100-2.800s.7-2 1-2.300c.2-.3.5-.3.700-.3h.5c.2 0 .4 0 .6.500l.8 2c.1.2.1.3 0 .5l-.3.5-.4.4c-.1.2-.3.3-.1.6.2.3.7 1.200 1.500 1.900 1 .9 1.900 1.200 2.200 1.300.3.1.4.1.6-.1l.8-.9c.2-.3.4-.2.6-.1l1.900.9c.3.1.5.2.5.3.1.2.1.8-.1 1.400Z"/></svg>
+</a>
+
+<!-- ============ DIÁLOGOS ============ -->
+<dialog id="dlgReel" class="dlg" role="dialog" aria-modal="true" aria-label="Showreel">
+  <button class="dlg-x" type="button" data-close aria-label="Cerrar">×</button>
+  <div class="dlg-body" id="reelBody"></div>
 </dialog>
 
-<script src="js/config.js"></script>
-<script src="js/main.js"></script>
+<dialog id="dlgBox" class="dlg" role="dialog" aria-modal="true" aria-label="Proyecto">
+  <button class="dlg-x" type="button" data-close aria-label="Cerrar">×</button>
+  <div class="dlg-body">
+    <div class="dlg-media" id="boxMedia"></div>
+    <div class="dlg-info">
+      <p class="tag" id="boxTag"></p>
+      <h3 id="boxTitle"></h3>
+      <p class="mut" id="boxLoc"></p>
+      <p id="boxDesc"></p>
+      <div class="dlg-nav">
+        <button class="pill" type="button" id="boxPrev" aria-label="Proyecto anterior">← Anterior</button>
+        <button class="pill" type="button" id="boxNext" aria-label="Proyecto siguiente">Siguiente →</button>
+      </div>
+    </div>
+  </div>
+</dialog>
+
+<dialog id="dlgPriv" class="dlg dlg-text" role="dialog" aria-modal="true" aria-labelledby="privTitle">
+  <button class="dlg-x" type="button" data-close aria-label="Cerrar">×</button>
+  <div class="dlg-body dlg-pad">
+    <h3 id="privTitle">Política de tratamiento de datos</h3>
+    <!-- TODO: revisa este resumen y, si quieres, pídele a un abogado que lo valide. -->
+    <p><b>Responsable:</b> Jesús Antonio Vega Ortega (VEGA FILMS), Sahagún, Córdoba, Colombia.</p>
+    <p><b>Finalidad:</b> usar los datos que escribes en el formulario únicamente para responder tu solicitud de cotización. No se venden ni se comparten con terceros para otros fines.</p>
+    <p><b>Datos que se recogen:</b> nombre, correo, teléfono (opcional), tipo de proyecto, lugar, fecha tentativa y mensaje.</p>
+    <p><b>Tus derechos (Ley 1581 de 2012):</b> conocer, actualizar, rectificar y solicitar la supresión de tus datos, y revocar tu autorización. Para hacerlo escribe a <b data-mailtxt="1">[TU_CORREO]</b>.</p>
+    <p class="mut">Los datos se conservan solo el tiempo necesario para atender tu solicitud.</p>
+  </div>
+</dialog>
+
+<script src="script.js" defer></script>
 </body>
 </html>
