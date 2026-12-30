@@ -78,7 +78,7 @@
 <!-- ============ HERO ============ -->
 <section class="hero" id="inicio" aria-labelledby="h-hero">
   <!-- TODO: reemplaza assets/hero.webp por un fotograma cinematográfico tuyo (1600×900, WebP, menos de 200 KB). -->
-  <img class="hero-bg" src="assets/hero.webp" width="1600" height="900" alt="" fetchpriority="high" decoding="async">
+  <img class="hero-bg" src="assets/hero.webp" width="1600" height="900" alt="" aria-hidden="true" fetchpriority="high" decoding="async">
   <div class="hero-shade" aria-hidden="true"></div>
   <div class="wrap hero-in">
     <p class="eyebrow">Director de Fotografía · Productor Audiovisual · Sahagún, Córdoba</p>
@@ -112,11 +112,19 @@
     <!-- TODO: por cada proyecto real cambia la imagen (assets/proy-*.webp, 960×540), el título, la ubicación y,
          si tienes video, agrega data-video="URL de YouTube/Vimeo o archivo .mp4" al <button class="card-open">. -->
     <ul class="grid" id="grid">
-      <li class="card wide" data-cat="documental">
+      <!-- ARCHIVOS .webp que debes colocar en ./assets/ (todos 16:9, 960×540 px, máx. 120 KB cada uno):
+           proy-mompox.webp  · Mompox, cine documental
+           proy-aereo.webp   · Tomas aéreas con dron
+           proy-foto.webp    · Fotografía de lugares
+           proy-color.webp   · Antes y después del color
+           proy-360.webp     · Recorridos inmersivos 360°
+           proy-eventos.webp · Cobertura de eventos culturales
+           Para video de un proyecto: agrega data-video="URL de YouTube/Vimeo o ./assets/archivo.mp4" al <button class="card-open"> -->
+      <li class="card" data-cat="documental">
         <button class="card-open" type="button" aria-label="Ver proyecto: Mompox, cine documental"
                 data-title="Mompox, cine documental" data-cat-label="Cine documental" data-loc="Santa Cruz de Mompox, Bolívar"
                 data-desc="El pueblo detenido en el tiempo, contado con dron, cámara y narración." data-video="">
-          <img src="assets/proy-mompox.webp" width="960" height="540" loading="lazy" decoding="async" alt="Vista de Santa Cruz de Mompox, proyecto de cine documental de VEGA FILMS (imagen de ejemplo)">
+          <img src="assets/proy-mompox.webp" width="960" height="540" loading="lazy" decoding="async" alt="Toma documental de arquitectura colonial en Santa Cruz de Mompox por Vega Films">
           <span class="ov"></span>
           <span class="txt"><span class="tag">Cine documental</span><span class="t">Mompox, cine documental</span><span class="loc">Santa Cruz de Mompox, Bolívar</span></span>
         </button>
@@ -125,7 +133,7 @@
         <button class="card-open" type="button" aria-label="Ver proyecto: Tomas aéreas con dron"
                 data-title="Tomas aéreas con dron" data-cat-label="Dron y aéreo" data-loc="Córdoba, Colombia"
                 data-desc="Perspectivas aéreas estabilizadas para territorio, eventos y turismo. VEGA AERIALS." data-video="">
-          <img src="assets/proy-aereo.webp" width="960" height="540" loading="lazy" decoding="async" alt="Toma aérea con dron en Córdoba, Colombia, de VEGA AERIALS (imagen de ejemplo)">
+          <img src="assets/proy-aereo.webp" width="960" height="540" loading="lazy" decoding="async" alt="Toma aérea con dron sobre el territorio de Córdoba, Colombia, por VEGA AERIALS">
           <span class="ov"></span>
           <span class="txt"><span class="tag">Dron y aéreo</span><span class="t">Tomas aéreas con dron</span><span class="loc">Córdoba, Colombia</span></span>
         </button>
@@ -134,7 +142,7 @@
         <button class="card-open" type="button" aria-label="Ver proyecto: Fotografía de lugares"
                 data-title="Fotografía de lugares" data-cat-label="Fotografía" data-loc="Córdoba, Colombia"
                 data-desc="Luz natural, arquitectura y paisaje." data-video="">
-          <img src="assets/proy-foto.webp" width="960" height="540" loading="lazy" decoding="async" alt="Fotografía de arquitectura y paisaje de VEGA FILMS (imagen de ejemplo)">
+          <img src="assets/proy-foto.webp" width="960" height="540" loading="lazy" decoding="async" alt="Fotografía de arquitectura y paisaje en Córdoba, Colombia, por Vega Films">
           <span class="ov"></span>
           <span class="txt"><span class="tag">Fotografía</span><span class="t">Fotografía de lugares</span><span class="loc">Córdoba, Colombia</span></span>
         </button>
@@ -143,18 +151,27 @@
         <button class="card-open" type="button" aria-label="Ver proyecto: Antes y después del color"
                 data-title="Antes y después del color" data-cat-label="Color Grading" data-loc="Colombia"
                 data-desc="Corrección y etalonaje con estilo cinematográfico." data-video="">
-          <img src="assets/proy-color.webp" width="960" height="540" loading="lazy" decoding="async" alt="Comparación antes y después de color grading, VEGA FILMS (imagen de ejemplo)">
+          <img src="assets/proy-color.webp" width="960" height="540" loading="lazy" decoding="async" alt="Comparación antes y después de color grading cinematográfico por Vega Films">
           <span class="ov"></span>
           <span class="txt"><span class="tag">Color Grading</span><span class="t">Antes y después del color</span><span class="loc">Colombia</span></span>
         </button>
       </li>
       <li class="card" data-cat="aereo">
-        <button class="card-open" type="button" aria-label="Ver proyecto: Recorridos 360 grados"
-                data-title="Recorridos 360°" data-cat-label="Dron y aéreo" data-loc="Colombia"
-                data-desc="Encuadres libres y perspectivas inmersivas con cámara 360°." data-video="">
-          <img src="assets/proy-360.webp" width="960" height="540" loading="lazy" decoding="async" alt="Captura de un recorrido en 360 grados de VEGA FILMS (imagen de ejemplo)">
+        <button class="card-open" type="button" aria-label="Ver proyecto: Recorridos inmersivos 360 grados"
+                data-title="Recorridos inmersivos 360°" data-cat-label="360° desde tierra y aire" data-loc="Colombia"
+                data-desc="Recorridos inmersivos en 360° desde tierra y aire, grabados con Insta360 X4 Air. No son tomas de dron tradicionales." data-video="">
+          <img src="assets/proy-360.webp" width="960" height="540" loading="lazy" decoding="async" alt="Recorrido inmersivo en 360 grados grabado con Insta360 X4 Air por Vega Films">
           <span class="ov"></span>
-          <span class="txt"><span class="tag">Dron y aéreo</span><span class="t">Recorridos 360°</span><span class="loc">Colombia</span></span>
+          <span class="txt"><span class="tag">360° desde tierra y aire</span><span class="t">Recorridos inmersivos 360°</span><span class="loc">Colombia</span></span>
+        </button>
+      </li>
+      <li class="card" data-cat="fotografia">
+        <button class="card-open" type="button" aria-label="Ver proyecto: Cobertura de eventos culturales"
+                data-title="Cobertura de eventos culturales" data-cat-label="Fotografía y video" data-loc="Sahagún, Córdoba"
+                data-desc="Cobertura fotográfica y en video de eventos culturales de la región." data-video="">
+          <img src="assets/proy-eventos.webp" width="960" height="540" loading="lazy" decoding="async" alt="Cobertura fotográfica de un evento cultural en Sahagún, Córdoba, por Vega Films">
+          <span class="ov"></span>
+          <span class="txt"><span class="tag">Fotografía y video</span><span class="t">Cobertura de eventos culturales</span><span class="loc">Sahagún, Córdoba</span></span>
         </button>
       </li>
     </ul>
@@ -255,7 +272,7 @@
       <article class="gear-card"><h4>DJI Flip</h4><p>Dron plegable estabilizado, con control con pantalla DJI RC 2.</p>
         <ul class="tags sm"><li>249 g</li><li>1/1.3" 48 MP</li><li>4K 60/100 fps</li><li>D-Log M</li><li>Vertical 2.7K</li><li>Transmisión O4</li></ul></article>
       <article class="gear-card"><h4>Insta360 X4 Air</h4><p>Cámara 360° para perspectivas inmersivas y encuadres libres.</p>
-        <ul class="tags sm"><li>360°</li></ul></article>
+        <ul class="tags sm"><li>Video inmersivo 360°</li><li>Hyperlapse</li><li>Starlapse</li><li>Encuadres libres</li></ul></article>
     </div>
     <h3 class="sub-h">Postproducción</h3>
     <ul class="tags"><li>DaVinci Resolve</li><li>Lightroom</li><li>CapCut</li></ul>
@@ -270,30 +287,24 @@
       <h2 id="h-contacto">Hablemos de tu próximo <em>proyecto.</em></h2>
       <p class="sub">Cuéntame qué tipo de proyecto tienes, el lugar y la fecha. Te respondo lo antes posible.</p>
 
-      <!-- TODO: reemplaza [TU_WHATSAPP] por tu número con indicativo, sin espacios ni +. Ej.: 57300XXXXXXX. También puedes ponerlo en script.js (CONFIG.whatsapp). -->
-      <a class="btn btn-primary btn-wa" data-wa="1" target="_blank" rel="noopener noreferrer"
-         href="https://wa.me/57[TU_WHATSAPP]?text=Hola%20Jes%C3%BAs%2C%20vi%20tu%20portafolio%20Vega%20Films%20y%20quiero%20cotizar%20un%20proyecto.">
-        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.2-4.6-4.1-4.7-4.3-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.3.5-.4.4c-.1.2-.3.3-.1.6.2.3.7 1.2 1.5 1.9 1 .9 1.900 1.200 2.200 1.300.3.1.4.1.6-.1l.8-.9c.2-.3.4-.2.600-.1l1.900.9c.3.1.5.2.5.3.1.2.1.8-.1 1.400Z"/></svg>
+      <!-- WhatsApp: se muestra cuando pongas tu número en script.js (CONFIG.whatsapp). Mientras tanto queda oculto. -->
+      <a class="btn btn-primary btn-wa" id="waMain" hidden target="_blank" rel="noopener noreferrer" href="#contacto">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.2-4.6-4.1-4.7-4.3-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.3.5-.4.4c-.1.2-.3.3-.1.6.2.3.7 1.2 1.5 1.9 1 .9 1.9 1.2 2.2 1.3.3.1.4.1.6-.1l.8-.9c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.8-.1 1.4Z"/></svg>
         Escribir por WhatsApp</a>
 
       <ul class="links">
-        <!-- TODO: reemplaza [TU_CORREO] por tu correo real. -->
-        <li><a href="mailto:[TU_CORREO]" data-mail="1"><span>Correo</span><b data-mailtxt="1">[TU_CORREO]</b></a></li>
-        <li class="socials">
-          <!-- TODO: reemplaza [URL_YOUTUBE] y [URL_TIKTOK] por tus enlaces reales. -->
-          <a href="https://www.instagram.com/vegafilmsprod" target="_blank" rel="noopener noreferrer" aria-label="Instagram de VEGA FILMS">
+        <!-- Correo: se muestra cuando pongas tu correo en script.js (CONFIG.correo). -->
+        <li id="liMail" hidden><a id="mailLink" href="#contacto"><span class="k">Correo</span><b id="mailTxt"></b></a></li>
+        <li class="socials" id="socials" aria-label="Redes sociales">
+          <a href="https://www.instagram.com/vegafilmsprod" target="_blank" rel="noopener noreferrer" aria-label="Instagram de Vega Films">
             <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.2" cy="6.8" r="1.2" fill="currentColor"/></svg></a>
-          <a href="[URL_YOUTUBE]" target="_blank" rel="noopener noreferrer" aria-label="YouTube de VEGA FILMS">
-            <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><rect x="2.5" y="5.5" width="19" height="13" rx="4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M10 9.5v5l4.5-2.5z" fill="currentColor"/></svg></a>
-          <a href="[URL_TIKTOK]" target="_blank" rel="noopener noreferrer" aria-label="TikTok de VEGA FILMS">
-            <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M14 3v11.2a3.700 3.700 0 1 1-3.700-3.700M14 3c.3 2.500 1.900 4.100 4.500 4.300" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></a>
         </li>
         <li class="loc-line">Sahagún, Córdoba · Colombia</li>
       </ul>
     </div>
 
     <form class="form" id="form" novalidate>
-      <!-- TODO: crea tu clave gratis en web3forms.com y ponla en script.js (CONFIG.web3formsKey). -->
+      <!-- Formulario: necesita tu clave de web3forms.com en script.js (CONFIG.web3formsKey). -->
       <div class="field"><label for="f-nombre">Nombre <span aria-hidden="true">*</span></label>
         <input id="f-nombre" name="nombre" type="text" autocomplete="name" required></div>
       <div class="field"><label for="f-correo">Correo electrónico <span aria-hidden="true">*</span></label>
@@ -332,17 +343,13 @@
       <p class="mut">Sahagún, Córdoba, Colombia</p>
     </div>
     <ul class="foot-links">
-      <li><a href="mailto:[TU_CORREO]" data-mail="1"><span data-mailtxt="1">[TU_CORREO]</span></a></li>
-      <li><a href="https://wa.me/57[TU_WHATSAPP]" data-wa-plain="1" target="_blank" rel="noopener noreferrer">WhatsApp</a></li>
+      <li id="fMail" hidden><a id="fMailLink" href="#contacto"><span id="fMailTxt"></span></a></li>
+      <li id="fWa" hidden><a id="fWaLink" href="#contacto" target="_blank" rel="noopener noreferrer">WhatsApp</a></li>
       <li><button type="button" class="link-btn" data-open-privacy>Política de datos</button></li>
     </ul>
-    <div class="socials">
-      <a href="https://www.instagram.com/vegafilmsprod" target="_blank" rel="noopener noreferrer" aria-label="Instagram de VEGA FILMS">
+    <div class="socials" id="footSocials">
+      <a href="https://www.instagram.com/vegafilmsprod" target="_blank" rel="noopener noreferrer" aria-label="Instagram de Vega Films">
         <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.2" cy="6.8" r="1.2" fill="currentColor"/></svg></a>
-      <a href="[URL_YOUTUBE]" target="_blank" rel="noopener noreferrer" aria-label="YouTube de VEGA FILMS">
-        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><rect x="2.5" y="5.5" width="19" height="13" rx="4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M10 9.5v5l4.5-2.5z" fill="currentColor"/></svg></a>
-      <a href="[URL_TIKTOK]" target="_blank" rel="noopener noreferrer" aria-label="TikTok de VEGA FILMS">
-        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M14 3v11.2a3.700 3.700 0 1 1-3.700-3.700M14 3c.3 2.500 1.900 4.100 4.500 4.300" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></a>
     </div>
   </div>
   <div class="wrap foot-bottom">
@@ -352,8 +359,8 @@
 </footer>
 
 <!-- Botón flotante de WhatsApp -->
-<a class="wa-float" data-wa-plain="1" href="https://wa.me/57[TU_WHATSAPP]?text=Hola%20Jes%C3%BAs%2C%20vi%20tu%20portafolio%20Vega%20Films%20y%20quiero%20cotizar%20un%20proyecto." target="_blank" rel="noopener noreferrer" aria-label="Escribir por WhatsApp a Vega Films">
-  <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.600 15.100L2 22l5-1.300A10 10 0 1 0 12 2Zm5.200 14.200c-.2.600-1.300 1.200-1.800 1.200-.5.100-1 .2-3.300-.7-2.800-1.200-4.600-4.100-4.700-4.300-.1-.2-1.100-1.500-1.100-2.800s.7-2 1-2.300c.2-.3.5-.3.700-.3h.5c.2 0 .4 0 .6.500l.8 2c.1.2.1.3 0 .5l-.3.5-.4.4c-.1.2-.3.3-.1.6.2.3.7 1.200 1.500 1.900 1 .9 1.900 1.200 2.200 1.300.3.1.4.1.6-.1l.8-.9c.2-.3.4-.2.6-.1l1.900.9c.3.1.5.2.5.3.1.2.1.8-.1 1.400Z"/></svg>
+<a class="wa-float" id="waFloat" hidden href="#contacto" target="_blank" rel="noopener noreferrer" aria-label="Escribir por WhatsApp a Vega Films">
+  <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.2-4.6-4.1-4.7-4.3-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.3.5-.4.4c-.1.2-.3.3-.1.6.2.3.7 1.2 1.5 1.9 1 .9 1.9 1.2 2.2 1.3.3.1.4.1.6-.1l.8-.9c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.8-.1 1.4Z"/></svg>
 </a>
 
 <!-- ============ DIÁLOGOS ============ -->
@@ -383,11 +390,11 @@
   <button class="dlg-x" type="button" data-close aria-label="Cerrar">×</button>
   <div class="dlg-body dlg-pad">
     <h3 id="privTitle">Política de tratamiento de datos</h3>
-    <!-- TODO: revisa este resumen y, si quieres, pídele a un abogado que lo valide. -->
+    <!-- Resumen de política: conviene que un abogado lo valide. -->
     <p><b>Responsable:</b> Jesús Antonio Vega Ortega (VEGA FILMS), Sahagún, Córdoba, Colombia.</p>
     <p><b>Finalidad:</b> usar los datos que escribes en el formulario únicamente para responder tu solicitud de cotización. No se venden ni se comparten con terceros para otros fines.</p>
     <p><b>Datos que se recogen:</b> nombre, correo, teléfono (opcional), tipo de proyecto, lugar, fecha tentativa y mensaje.</p>
-    <p><b>Tus derechos (Ley 1581 de 2012):</b> conocer, actualizar, rectificar y solicitar la supresión de tus datos, y revocar tu autorización. Para hacerlo escribe a <b data-mailtxt="1">[TU_CORREO]</b>.</p>
+    <p><b>Tus derechos (Ley 1581 de 2012):</b> conocer, actualizar, rectificar y solicitar la supresión de tus datos, y revocar tu autorización. Para hacerlo, contáctame por <b id="privMail">el formulario de este sitio o por Instagram</b>.</p>
     <p class="mut">Los datos se conservan solo el tiempo necesario para atender tu solicitud.</p>
   </div>
 </dialog>
