@@ -7,11 +7,11 @@
   /* ================== CONFIGURACIÓN (edita solo este bloque) ==================
      Lo que dejes vacío ('') se oculta del sitio: no aparecen cajas vacías ni enlaces rotos. */
   var CONFIG = {
-    whatsapp: '',        // Solo dígitos con indicativo 57, sin espacios ni +. Ej.: '573001234567'
-    correo: '',          // Tu correo real. Ej.: 'tucorreo@dominio.com'
+    whatsapp: '573006907107', // Solo dígitos con indicativo 57, sin espacios ni +. Ej.: '573001234567'
+    correo: 'juanvega1612p@gmail.com', // Tu correo real. Ej.: 'tucorreo@dominio.com'
     web3formsKey: '',    // Clave pública de https://web3forms.com
     redes: {
-      instagram: 'https://www.instagram.com/vegafilmsprod',
+      instagram: 'https://www.instagram.com/vegafilmsprod/',
       youtube: '',       // URL completa o vacío
       tiktok: ''         // URL completa o vacío
     },
@@ -46,14 +46,16 @@
     youtube: ['YouTube de Vega Films', '<rect x="2.5" y="5.5" width="19" height="13" rx="4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M10 9.5v5l4.5-2.5z" fill="currentColor"/>'],
     tiktok: ['TikTok de Vega Films', '<path d="M14 3v11.2a3.7 3.7 0 1 1-3.7-3.7M14 3c.3 2.5 1.9 4.1 4.5 4.3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>']
   };
+  var extras = '';
   ['youtube', 'tiktok'].forEach(function (k) {
     var u = CONFIG.redes[k]; if (!/^https?:\/\//.test(u || '')) return;
-    var html = '<a href="' + esc(u) + '" target="_blank" rel="noopener noreferrer" aria-label="' + ICONS[k][0] + '"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">' + ICONS[k][1] + '</svg></a>';
-    $('#socials').insertAdjacentHTML('beforeend', html);
-    $('#footSocials').insertAdjacentHTML('beforeend', html);
+    extras += '<a href="' + esc(u) + '" target="_blank" rel="noopener noreferrer" aria-label="' + ICONS[k][0] + '"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">' + ICONS[k][1] + '</svg></a>';
   });
-  if (!/^https?:\/\//.test(CONFIG.redes.instagram || '')) { $$('#socials a, #footSocials a').forEach(function (a) { if (/instagram/.test(a.href)) a.remove(); }); }
-  $$('.socials').forEach(function (s) { if (!s.children.length) s.hidden = true; });
+  if (extras) {
+    $('.loc-line').insertAdjacentHTML('beforebegin', '<li class="socials">' + extras + '</li>');
+    $('.foot-grid').insertAdjacentHTML('beforeend', '<div class="socials">' + extras + '</div>');
+  }
+  if (!/^https?:\/\//.test(CONFIG.redes.instagram || '')) { $('#liIg').hidden = true; $('#fIg').hidden = true; }
   if (CONFIG.mostrarRUAS) { var r = $('#ruas'); r.textContent = '· ' + CONFIG.ruas; r.hidden = false; }
 
   /* ---------- menú ---------- */
@@ -103,7 +105,7 @@
   /* ---------- showreel ---------- */
   var btnReel = $('#btnShowreel');
   btnReel.addEventListener('click', function () {
-    var v = mediaHTML(CONFIG.showreel, './assets/showreel-poster.webp', 'Showreel de VEGA FILMS');
+    var v = CONFIG.showreel ? mediaHTML(CONFIG.showreel, './assets/showreel-poster.webp', 'Showreel de VEGA FILMS') : '';
     $('#reelBody').innerHTML = v
       ? '<div class="dlg-media">' + v + '</div>'
       : '<div class="soon"><h3>Showreel en edición</h3><p>Explora los proyectos seleccionados mientras tanto.</p><button class="btn btn-primary" type="button" id="reelGo">Ver trabajos</button></div>';
